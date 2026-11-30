@@ -24,7 +24,7 @@ jobs:
 
       # Pin npm to a stable provenance-compatible version
       - name: Update npm
-        run: npm install -g npm@12.2.1
+        run: npm install -g npm@12.2.3
       - run: npm ci
       - run: npm run build --if-present
 
